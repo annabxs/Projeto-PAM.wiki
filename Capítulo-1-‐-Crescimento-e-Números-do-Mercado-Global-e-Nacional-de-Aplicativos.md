@@ -1,0 +1,1 @@
+# Crescimento e Números do Mercado Global e Nacional de Aplicativos

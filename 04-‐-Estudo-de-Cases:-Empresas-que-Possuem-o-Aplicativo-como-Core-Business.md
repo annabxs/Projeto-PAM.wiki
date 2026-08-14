@@ -1,0 +1,1 @@
+# Estudo de Cases: Empresas que Possuem o Aplicativo como Core Business

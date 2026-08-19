@@ -1,4 +1,4 @@
-# Estudo de Cases: Empresas que Possuem o Aplicativo como Core Business
+# 4. Estudo de Cases: Empresas que Possuem o Aplicativo como Core Business
 
 Chamamos de “Core do Business” aquilo que é a atividade central de uma empresa, ou seja, sua principal fonte de receita, o que a diferencia dos seus concorrentes. Como consequência, ao estudarmos empresas que tenham o aplicativo como core do business, estamos nos referindo a empresas que dependem quase que completamente de aplicações móveis para suas atividades essenciais, como processamento de dados, conexão de oferta e demanda etc. 
 Abaixo estão alguns estudos de cases específicos que dependem de aplicações para sua sobrevivência no mercado.

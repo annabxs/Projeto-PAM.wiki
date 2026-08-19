@@ -1,11 +1,11 @@
-# Perspectivas Futuras e Projeções de Mercado
+# 5. Perspectivas Futuras e Projeções de Mercado
 O mercado de aplicativos móveis tem boas perspectivas para os próximos anos. Isso acontece principalmente porque o celular deixou de ser apenas um meio de comunicação e passou a ser uma das principais ferramentas utilizadas para acessar serviços, consumir conteúdo, fazer compras, estudar e até realizar operações bancárias.
 
 No Brasil, esse cenário é bastante forte. Segundo o IBGE, em 2025, 97,4% dos domicílios brasileiros possuíam telefone celular e 95% tinham acesso à Internet. Além disso, segundo o Cetic.br, o celular foi utilizado por 100% dos usuários de Internet pesquisados para acessar a rede em 2024. Esses dados mostram a importância que os dispositivos móveis já possuem no cotidiano da população.
 
 No mercado mundial, a expectativa também é de crescimento. A Grand View Research estima que o mercado de aplicativos móveis poderá atingir aproximadamente US$ 626 bilhões até 2030, com uma taxa média de crescimento de 14,3% ao ano entre 2024 e 2030. Esse crescimento está relacionado principalmente ao aumento do uso de smartphones, à expansão da Internet e à quantidade cada vez maior de serviços oferecidos por aplicativos.
 
-## Inteligência Artificial
+## 5.1 Inteligência Artificial
 
 Uma das principais tecnologias que deve influenciar esse mercado é a Inteligência Artificial (IA). Ela já está presente em diversos aplicativos, mas a tendência é que sua utilização aumente bastante nos próximos anos.
 
@@ -13,7 +13,7 @@ A IA pode ser utilizada para recomendar conteúdos, analisar o comportamento do 
 
 Existe uma tendência de executar parte dessas funções diretamente no smartphone, utilizando os próprios processadores do aparelho. Isso pode deixar algumas funções mais rápidas e diminuir a necessidade de enviar todos os dados para servidores externos.
 
-## 5G e Dispositivos Conectados
+## 5.2 5G e Dispositivos Conectados
 
 Uma tecnologia importante para o futuro dos aplicativos é o 5G. A maior velocidade e a menor latência das redes permitem o desenvolvimento de aplicações que precisam de comunicação praticamente em tempo real.
 
@@ -21,7 +21,7 @@ Isso acaba beneficiando áreas como jogos em nuvem, realidade aumentada, telemed
 
 O celular pode deixar de ser apenas um dispositivo utilizado individualmente e passar a funcionar como uma espécie de central de controle de outros equipamentos e serviços.
 
-## Oportunidades e Desafios
+## 5.3 Oportunidades e Desafios
 
 Esse crescimento também deve gerar novas oportunidades para empresas e profissionais da área de tecnologia. Empresas de praticamente todos os setores podem utilizar aplicativos para melhorar seus serviços e ter contato direto com seus clientes.
 
@@ -29,7 +29,7 @@ Em outro ponto de vista, o aumento da quantidade de informações pessoais utili
 
 Fora isso, existe uma grande concorrência no mercado. Criar um aplicativo não significa que ele terá sucesso. É necessário oferecer uma boa experiência para o usuário, resolver um problema real e conseguir se destacar entre várias outras soluções.
 
-## Projeções para os Próximos Anos
+## 5.4 Projeções para os Próximos Anos
 
 De acordo com a GSMA, as tecnologias e os serviços móveis poderão contribuir com aproximadamente US$ 700 bilhões para a economia da América Latina até 2030, mostrando a importância que o setor deve continuar tendo na região.
 

@@ -1,9 +1,9 @@
-# Crescimento e Números do Mercado Global e Nacional de Aplicativos
+# 1. Crescimento e Números do Mercado Global e Nacional de Aplicativos
 O mercado de aplicativos mobile é um dos segmentos do mundo da tecnologia que mais geram receitas, apresentando tamanho crescimento crescente ano após ano. O aumento do uso e consumo de dispositivos móveis tornou tamanho impulsionamento cada vez maior juntamente com a maior disponibilidade de acesso aos serviços baseados em aplicativos. A digitalização de serviços do comércio eletrônico e do uso de inteligência artificial impulsiona a criação e o consumo de aplicativos em praticamente todos os setores, o que gera um efeito não apenas forte dentro do cenário nacional, mas global também.
 
 Esses e outros fatores ocasionaram em uma movimentação de centenas de bilhões de dólares por ano dentro do mercado, com a tendência de haver um crescimento ainda maior com o passar dos anos.
 
-## Cenário Global
+## 1.1 Cenário Global
 
 Atualmente, o mercado global de aplicativos, como anteriormente citado, apresenta uma forte força econômica, realizando de forma global movimentações monetárias a todo momento, com a grande probabilidade de aumentar cada vez mais a quantidade de dinheiro movimentada durante o ano.
 
@@ -15,7 +15,7 @@ Mesmo com a queda de quase 3% nos downloads para aplicativos mobile, em 2025, os
 	
 Os principais fatores do crescimento global do mercado de aplicativos estar com tamanha tendência de crescimento se trata de uma série de motivos, alguns abordados e outros não, como a popularização da inteligência artificial, crescimento de aplicativos com assinaturas, digitalização de serviços financeiros, educação e saúde, maior tempo gasto pelos usuários em dispositivos móveis.
 
-## Cenário Nacional de Aplicativos
+## 1.2Cenário Nacional de Aplicativos
 
 O Brasil detém do que se trata de um dos maiores mercados de aplicativos de toda a américa latina, destacando-se na região como um mercado vital, principalmente caracterizado pela grande utilização de aplicativos através de dispositivos Android. As pesquisas financiadas pelo governo concentram-se na ampliação do acesso global à saúde. Além disso, nossa nação contribuiu para a produção científica na saúde digital da América Latina, incentivando aplicativos móveis para gestão hospitalar, telessaúde e autogestão de doenças crônicas.
 	

@@ -1,4 +1,4 @@
-# 3 Carreiras e Perfis Profissionais
+# 3. Carreiras e Perfis Profissionais
 
 Para entender o desenvolvimento de aplicativos móveis, é primeiro necessário compreender as carreiras que a área engloba, desde a fase do design inicial até o planejamento e coordenação do projeto.
 
